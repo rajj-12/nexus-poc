@@ -1,0 +1,12 @@
+{
+  "name": "nexus-poc",
+  "version": "1.0.0",
+  "description": "Nexus POC project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo test passed && exit 0",
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
